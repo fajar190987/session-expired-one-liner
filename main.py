@@ -1,3 +1,5 @@
+"""Session-expired notice, one line, maximum damage."""
+
 LINE = (
     "Your session expired — along with your draft, your cart, and your patience. "
     "Log in again to recover everything except the patience."
