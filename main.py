@@ -3,5 +3,7 @@ LINE = (
     "Log in again to recover everything except the patience."
 )
 
+assert 1 <= len(LINE) <= 199, len(LINE)
+
 with open('/output/entry.txt', 'w', encoding='utf-8') as f:
-    f.write(LINE)
+    f.write(LINE.strip())
